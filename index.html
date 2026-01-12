@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chennai Map with Hotspots</title>
+
+    <!-- External CSS Link -->
+    <link rel="stylesheet" href="styles.css">
+
+    <style>
+        /* Embedded CSS for specific elements */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+        }
+        .map-container {
+            text-align: center;
+            padding: 20px;
+            background-color: #fff;
+            border: 2px solid #ddd;
+            margin-top: 20px;
+        }
+        iframe {
+            border: none;
+        }
+        .frame-container {
+            display: flex;
+            justify-content: space-between;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Welcome to Chennai Map</h1>
+        <p>Explore the map with interactive hotspots!</p>
+    </header>
+
+    <div class="frame-container">
+        <!-- Right Frame (Frame to display content) -->
+        <iframe src="https://en.wikipedia.org/wiki/Chennai" width="400" height="200" loading="lazy"></iframe>
+    </div>
+
+    <!-- Image Map with Hotspots -->
+    <div class="map-container">
+        <h2>Chennai City Map</h2>
+        <img src="chennai-img.jpg" usemap="#chennaiMap" width="400" height="400" alt="Chennai City Map">
+        <map name="chennaiMap">
+            <area shape="rect" coords="100,120,200,180" alt="Marina Beach" href="https://en.wikipedia.org/wiki/Marina_Beach">
+            <area shape="rect" coords="300,150,400,250" alt="Fort St. George" href="https://en.wikipedia.org/wiki/Fort_St._George,_Chennai">
+            <area shape="rect" coords="500,100,600,200" alt="Kapaleeshwarar Temple" href="https://en.wikipedia.org/wiki/Kapaleeshwarar_Temple">
+        </map>
+    </div>
+
+    <footer>
+        <p>Created by Your Name. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
